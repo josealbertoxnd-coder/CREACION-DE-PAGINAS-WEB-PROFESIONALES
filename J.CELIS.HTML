@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diseño Web Profesional | Impulsa tu Negocio</title>
+
+<style>
+:root {
+    --primary:#0b1d3a;
+    --secondary:#1e90ff;
+    --accent:#ff7a00;
+    --light:#f5f7fb;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background:var(--light);
+    color:#333;
+}
+
+/* HERO */
+.hero {
+    background:linear-gradient(135deg, #0b1d3a, #102e5e);
+    color:#fff;
+    padding:90px 20px;
+    text-align:center;
+}
+
+.hero h1 {
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p {
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.hero a {
+    display:inline-block;
+    margin-top:30px;
+    padding:16px 35px;
+    background:var(--accent);
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+.hero a:hover {
+    background:#e06800;
+}
+
+/* SECTIONS */
+section {
+    padding:70px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title {
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2 {
+    font-size:2.4rem;
+    color:var(--primary);
+}
+
+/* SERVICES */
+.services {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:25px;
+}
+
+.card {
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover {
+    transform:translateY(-8px);
+}
+
+.card h3 {
+    color:var(--secondary);
+    margin-bottom:10px;
+}
+
+/* PRICING */
+.pricing {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:30px;
+}
+
+.price-card {
+    background:#fff;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+    position:relative;
+}
+
+.price-card.popular {
+    border:3px solid var(--accent);
+    transform:scale(1.05);
+}
+
+.badge {
+    position:absolute;
+    top:-15px;
+    right:20px;
+    background:var(--accent);
+    color:#fff;
+    padding:6px 15px;
+    border-radius:20px;
+    font-size:.85rem;
+    font-weight:bold;
+}
+
+.price-card h3 {
+    color:var(--primary);
+    font-size:1.5rem;
+}
+
+.price {
+    font-size:2.5rem;
+    color:var(--secondary);
+    margin:15px 0;
+}
+
+.price span {
+    font-size:1rem;
+    color:#555;
+}
+
+.price-card ul {
+    list-style:none;
+    margin:25px 0;
+}
+
+.price-card ul li {
+    margin-bottom:10px;
+}
+
+.price-card a {
+    display:block;
+    text-align:center;
+    padding:14px;
+    background:var(--secondary);
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.price-card a:hover {
+    background:#1573cc;
+}
+
+/* CTA */
+.cta {
+    background:linear-gradient(135deg, #1e90ff, #0066cc);
+    color:#fff;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.cta h2 {
+    font-size:2.3rem;
+    margin-bottom:15px;
+}
+
+.cta a {
+    margin-top:20px;
+    display:inline-block;
+    padding:16px 40px;
+    background:#fff;
+    color:#0066cc;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* FOOTER */
+footer {
+    background:#0b1d3a;
+    color:#ccc;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>COTIZA TU PROPIA PAGINA WEB PARA TU NEGOCIO</h1>
+    <p>Diseño páginas web modernas, rápidas y profesionales para atraer clientes y aumentar tus ventas.</p>
+    <a href="#planes">Ver Planes</a>
+</div>
+
+<!-- SERVICES -->
+<section>
+    <div class="section-title">
+        <h2>¿Qué puedo hacer por tu negocio?</h2>
+    </div>
+
+    <div class="services">
+        <div class="card">
+            <h3>Diseño Profesional</h3>
+            <p>Imagen moderna que genera confianza y credibilidad.</p>
+        </div>
+        <div class="card">
+            <h3>Optimizada para Ventas</h3>
+            <p>Estructura pensada para convertir visitantes en clientes.</p>
+        </div>
+        <div class="card">
+            <h3>100% Responsiva</h3>
+            <p>Perfecta en celular, tablet y computador.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="planes">
+    <div class="section-title">
+        <h2>Planes y Precios</h2>
+        <h2>UN SOLO PAGO</h2>
+    </div>
+
+    <div class="pricing">
+        <div class="price-card">
+            <h3>Básico</h3>
+            <div class="price">$500.000<span> COP</span></div>
+            <ul>
+                <li>✔ Página informativa</li>
+                <li>✔ Diseño moderno</li>
+                <li>✔ Adaptada a celulares Y computadores</li>
+                <li>✔ Entrega rápida</li>
+            </ul>
+            <a href="https://wa.me/573026389692">Elegir Plan</a>
+        </div>
+
+        <div class="price-card popular">
+            <div class="badge">Más vendido</div>
+            <h3>Profesional</h3>
+            <div class="price">$1.500.000<span> COP</span></div>
+            <ul>
+                <li>✔ Todo lo del Básico</li>
+                <li>✔ Secciones personalizadas</li>
+                <li>✔ Botón WhatsApp</li>
+                <li>✔ Optimización SEO básica</li>
+    
+            </ul>
+            <a href="https://wa.me/573026389692">Elegir Plan</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium</h3>
+            <div class="price">$2.000.000<span> COP</span></div>
+            <ul>
+                <li>✔ Diseño exclusivo</li>
+                <li>✔ Landing o tienda</li>
+                <li>✔ Alto enfoque en ventas</li>
+                <li>✔ Soporte personalizado</li>
+                <li>✔ Todo lo anteriormente mencionado</li>
+            </ul>
+            <a href="https://wa.me/573026389692">Elegir Plan</a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<div class="cta">
+    <h2>Haz crecer tu negocio hoy</h2>
+    <p>Escríbeme y recibe asesoría gratuita RESPONDEMOS TODAS TUS DUDAS</p>
+    <a href="https://wa.me/573026389692">Contactar por WhatsApp</a>
+</div>
+
+<footer>
+    © 2025 | Diseño y Desarrollo Web Profesional
+</footer>
+
+</body>
+</html>
+
